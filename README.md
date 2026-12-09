@@ -4,6 +4,13 @@
 
 **关键词**：联网搜索 · web-search · AI Agent · Skill · 工作流 · 自动化 · Claude Code · AI workflow
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：三级回退检索，结论带出处与日期。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
